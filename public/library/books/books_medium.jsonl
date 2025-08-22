@@ -1,0 +1,2 @@
+{"id":1,"payoutMultiplier":0,"events":[{"index":0,"type":"reveal","level":0,"block":2,"result":"bomb","gameOver":true}],"criteria":"medium"}
+{"id":2,"payoutMultiplier":2.25,"events":[{"index":0,"type":"reveal","level":0,"block":1,"result":"safe","multiplier":2.25},{"index":1,"type":"cashOut","level":0,"multiplier":2.25}],"criteria":"medium"}
